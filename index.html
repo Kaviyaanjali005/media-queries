@@ -1,0 +1,52 @@
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<style>
+
+    .container{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content: space-around;
+    }
+    .one{
+        background-color:blueviolet;
+        margin:5px;
+        height:100px;
+        flex-basis:100%;
+    }
+    .two, .three, .four{
+        background-color:aquamarine;
+        margin:5px;
+        height:100px;
+        flex-basis:30%;
+    }
+    @media  screen and (max-width:1000px) {
+        .one{
+            flex-basis:100%;
+        }
+        .two, .three, .four{
+            flex-basis:30%;
+        }
+    }
+
+    @media screen and (max-width:800px){
+         .one{
+            flex-basis:100%;
+        }
+        .two, .three, .four{
+            flex-basis:100%;
+        }
+    }
+
+
+</style>
+
+
+
+
+<div class="container">
+    <div class="one"></div>
+    <div class="two"></div>
+    <div class="three"></div>
+    <div class="four"></div>
+</div>
